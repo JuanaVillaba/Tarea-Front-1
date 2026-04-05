@@ -1,60 +1,26 @@
-<!DOCTYPE html> <!---->
-<html lang="es"><!--Idioma de la pagina en español-->
+<!DOCTYPE html>
+<html lang="es">
     <head>
-        <meta charset="UTF-8"> <!--Hace que los carecteres se vean correctamente, ejemplo "Ñ"-->
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="css/style.css"> <!--Link que toma los estilos css de cierta ubicacion -->
+        <link rel="stylesheet" href="css/style.css">
         <title>Tarea numero 1</title>
     </head>
     <body>
-        <h1>Menu</h1><!--Titulo de h1-->
+        <h1>Formulario</h1>
+        <form action="#" method="post">
+            <label for="nombre">Nombre:</label><br>
+            <input type="text"><br>
 
-        <table> <!--Tabla de menu donde se hacen las referencias, se coloco en tabla para que se vea mas ordenado-->
-            <thead><!--Cuerpo del titulo, se puede colocar una o mas titulos-->
-                <th>Tipos de razas de perro</th> <!--Titulo de tabla-->
-            </thead>
-            <tbody><!--Cuerpo del body donde se coloca la informacion dentro de la tabla-->
-                <td><!--Etiqueta para colocar la informacion, necesaria sin esta no se visualiza-->
-                    <ul><!--Lista desordenada-->
-                        <li><a href="#ladrador">Ladrador retriever</a></li><!--Titulo que esta vinculado al identificador del encabezado dentro del mismo html-->
-                        <li><a href="#dalmata">Dalmata</a></li>
-                        <li><a href="#ovejero">Ovejero Aleman</a></li>
-                        <li><a href="#golden">Golden retriever</a></li>
-                        <li><a href="#greyhound">Greyhound</a></li>
-                        <li><a href="#beagle">Beagle</a></li>
-                        <li><a href="#chihuahua">Chihuahua</a></li>
-                        <li><a href="#caniche">Caniche</a></li>
-                        <li><a href="#ratter">Ratter</a></li>
-                    </ul>
-                </td>
-            </tbody>
-        </table>
-        <h2 id="labrador">Labrador retriever</h2><!--Titulo del encabezado con un identificador-->
-        <p>El labrador retriever (también conocido como cobrador de Labrador, perdiguero de Labrador o simplemente labrador) es una raza de perro de origen canadiense que se desarrolló en el Dominio de Terranova (hoy Terranova y Labrador). Es una de las razas más populares del mundo por la cantidad de ejemplares registrados.</p>
-        <!--Parrafo con informacion de wikipedia-->
-        <h2 id="dalmata">Dalmata</h2>
-        <p>El dálmata es una raza de perro que debe su nombre a la histórica región de Dalmacia, en la costa oriental del mar Adriático. Su característica principal es su singular pelaje moteado de color negro, hígado o limón. Está clasificada como la raza número 153, sección 3 del grupo 6 de la Federación Cinológica Internacional.</p>
-        
-        <h2 id="ovejero">Ovejero Aleman</h2>
-        <p>El pastor alemán (en alemán: Deutscher Schäferhund), también conocido como ovejero alemán, es una raza de perro pastor originaria de Alemania de tamaño mediano a grande. La raza es relativamente nueva, ya que su origen se remonta a 1899. Forman parte del grupo de pastoreo, ya que fueron perros desarrollados originalmente para reunir y vigilar ganado. Desde entonces, sin embargo, gracias a su fuerza, inteligencia, capacidad de entrenamiento y obediencia, los pastores alemanes de todo el mundo son a menudo la raza preferida para muchos otros tipos de trabajo, como son: perro policía, perro militar, perro guardián, guía de ciegos, animal de rescate, y otros, según el uso que le den las fuerzas y cuerpos de seguridad y el ejército. En muchos países incluso cuentan con unidades específicas denominadas K-9.</p>
+            <label for="apellido">Apellido: </label><br>
+            <input type="text"><br>
 
-        <h2 id="golden">Golden retriever</h2>
-        <p>El golden retriever es una raza de perro cobrador que se desarrolló alrededor de 1850 en el Reino Unido, concretamente en Escocia. Con sus características de perro cobrador, sabueso, bloodhound y spaniel de agua, es un hábil perro de caza con aptitudes para el rastreo. Posee una disposición amigable y una actitud que lo ha convertido en una de las razas familiares más populares (mediante registro) en los Estados Unidos y en Canadá, el quinto más popular en Australia, y la octava raza más popular en el Reino Unido.</p>
-        
-        <h2 id="greyhound">Greyhound</h2>
-        <p>El galgo inglés (en inglés: Greyhound) es una raza de perro de origen británico, considerada la mejor raza para la caza de la liebre y las carreras de galgos, y desde el aumento de la adopción a gran escala de galgos de carreras retirados, la raza ha experimentado un resurgimiento de su popularidad como mascota familiar.</p>
-        
-        <h2 id="beagle">Beagle</h2>
-        <p>El beagle es una raza de perro de tamaño pequeño a mediano. Tiene un aspecto similar al foxhound, pero de menor tamaño, con patas más cortas y orejas más largas y caídas. Este perro, clasificado en el grupo 6, sección 1.3 por la Federación Cinológica Internacional, es un sabueso utilizado principalmente para rastrear liebres, conejos y otras piezas de caza. Su gran capacidad olfativa e instinto de rastreo hace que se utilicen como perros de detección de importaciones agrícolas prohibidas y productos alimenticios en cuarentena a lo largo de todo el mundo. Son animales inteligentes, y populares como animales domésticos debido a su talla, carácter tranquilo y carencia de problemas de salud congénitos. Estas características también hacen de él una opción como sujeto de experimentación in vivo.</p>
-        
-        <h2 id="chihuahua">Chihuahua</h2>
-        <p>El chihuahua, también conocido como chihuahueño, es una raza de perro originaria de México, una de las razas de perros más antiguas del continente americano, además de ser el perro más pequeño del mundo.</p>
-        
-        <h2 id="caniche">Caniche</h2>
-        <p>El caniche (en inglés, poodle) es una raza canina que hasta el siglo XV se consideró de uso exclusivo de los aristócratas y nobles. Fue un perro cobrador de aguas hasta el Renacimiento: recuperaban las presas ya cazadas que habían caído al agua, como patos y cisnes. Hoy en día se les encuentra frecuentemente en las exposiciones caninas de belleza. Existen cuatro variedades: grande, mediano, enano y toy y en diferentes colores como por ejemplo rosa</p>
+            <label for="correo">Correo electronico</label><br>
+            <input type="email"><br>
 
-        <h2 id="ratter">Ratter</h2>
-        <p>Un perro ratonero es cualquier perro utilizado para atrapar y matar ratas y alimañas similares. En muchos países se encuentran razas especializadas en la caza de ratas . Un perro ratonero típico es de tamaño pequeño a mediano y tiene un pelaje corto y liso; sin embargo, se puede utilizar una amplia gama de razas y autóctonas. El uso de perros ratoneros se considera ampliamente como el método más ecológico, humano y eficiente para exterminar roedores. Se considera que los perros ratoneros son más eficientes que los gatos domésticos.</p>
-        
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+            
+        </form>
     </body>
 </html>
