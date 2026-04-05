@@ -1,21 +1,11 @@
-span{
-    color: lightcoral;
-}
-#tabla{
-    border: 2px solid;
-    border-color: chocolate;
-    border-collapse: collapse;
-    width:60%;
+h1{
     text-align: center;
+}
+body{
+    background-color: lightblue;
+}
+table{
+    border: 1px solid;
+    border-collapse: collapse;
     justify-self: center;
-}
-th{
-    background-color: antiquewhite;
-}
-td{
-    border: 2px solid;
-    border-color: chocolate;
-}
-#especies{
-    font-weight: bold;
 }
