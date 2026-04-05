@@ -2,17 +2,23 @@ h1{
     text-align: center;
 }
 
+body{
+  background-color: rgba(255, 160, 122, 0.33);
+}
 
-table,td,th{
-  border: 1px solid;
-  border-collapse: collapse;
-}
-table{
+.contenedor{
   justify-self: center;
-  width: 800px;
-  height: 150px;
-  background-color: lightblue;
+  padding: 15px 15px 15px 15px;
+  background-color: lightcoral;
+  width: 200px;
+  height: 30%;
+  
 }
-th{
-  background-color:steelblue
+label,input{
+  display: flex;
+  justify-self: center;
+}
+.botones{
+  display: flex;
+  justify-self: center;
 }
