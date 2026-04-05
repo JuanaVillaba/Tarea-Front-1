@@ -2,7 +2,7 @@ h1{
     text-align: center;
 }
 body{
-    background-color: lightpink;
+    background-color: lightseagreen;
 }
 
 
@@ -13,4 +13,11 @@ form{
 }
 input{
     margin-bottom: 15px;
+}
+
+#titulo{
+    font-weight: bold;
+}
+select{
+    margin-top: 7px;
 }
