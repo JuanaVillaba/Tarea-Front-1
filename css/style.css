@@ -3,22 +3,13 @@ h1{
 }
 
 body{
-  background-color: rgba(255, 160, 122, 0.33);
+  background-color: rgba(210, 105, 30, 0.535);
 }
 
-.contenedor{
-  justify-self: center;
-  padding: 15px 15px 15px 15px;
-  background-color: lightcoral;
-  width: 200px;
-  height: 30%;
-  
-}
-label,input{
+img, li{
   display: flex;
   justify-self: center;
 }
-.botones{
-  display: flex;
-  justify-self: center;
+li{
+  font-size: 20px;
 }
