@@ -1,15 +1,66 @@
 h1{
     text-align: center;
 }
+h2{
+  font-size: 40px;
+}
 
 body{
-  background-color: rgba(210, 105, 30, 0.535);
+  background-color:rgba(210, 105, 30, 0.572);
 }
 
-img, li{
+.cachorro, .adultez{
   display: flex;
-  justify-self: center;
+  text-align: left;
+  justify-content:flex-start;
 }
-li{
-  font-size: 20px;
+.adolecencia, .vejez{
+  display: flex;
+  align-items: left;
+  justify-content: space-between; 
+}
+
+.textoCachorro, .textoAdultez{
+
+  padding-left: 10%;
+}
+.textoAdolecencia, .textoVejez{
+  
+  padding-left: 3%;
+  
+  /*padding-right: 10%;*/
+}
+#imagenIzquierda1{
+  width: 30%;
+}
+#imagenIzquierda2{
+  width: 50%;
+}
+
+#imagenDerecha1{
+  width: 40%;
+}
+#imagenDerecha2{
+  width: 45%;
+}
+
+table{
+  width: 120%;
+}
+table,td,th{
+  border: 1px solid black;
+}
+
+form{
+  
+  background-color: antiquewhite;
+  text-align: center;
+  justify-self: center;
+  width: 200px;
+  height: 100px;
+}
+
+#inicio{
+  
+  text-align: center;
 }
