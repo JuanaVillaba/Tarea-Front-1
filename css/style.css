@@ -2,22 +2,21 @@ h1{
     text-align: center;
 }
 body{
-    background-color: lightseagreen;
+    background-color: lightyellow;
 }
 
-
-form{
-    padding: 15px 15px 15px 15px;
-    background-color: antiquewhite;
-    justify-self: center;
-}
-input{
-    margin-bottom: 15px;
+main {
+  display: flex; /* Activa el modo flexible */
+  gap: 20px;     /* Espacio entre la sección y el aside */
+  padding: 20px;
 }
 
-#titulo{
-    font-weight: bold;
+section {
+  flex: 1.5; 
 }
-select{
-    margin-top: 7px;
+
+aside {
+  flex: 1;
+  background-color: steelblue;
+  height: 120px;
 }
