@@ -1,22 +1,18 @@
 h1{
     text-align: center;
 }
-body{
-    background-color: lightcyan;
-}
 
-main {
-  display: flex; /* Activa el modo flexible */
-  gap: 20px;     /* Espacio entre la sección y el aside */
-  padding: 20px;
-}
 
-section {
-  flex: 1.5; 
+table,td,th{
+  border: 1px solid;
+  border-collapse: collapse;
 }
-
-aside {
-  flex: 1;
-  background-color: steelblue;
-  height: 120px;
+table{
+  justify-self: center;
+  width: 800px;
+  height: 150px;
+  background-color: lightblue;
+}
+th{
+  background-color:steelblue
 }
